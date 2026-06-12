@@ -1,0 +1,128 @@
+/* Configuración General del Fondo Oscuro */
+body {
+    background-color: #0b0f19;
+    color: #e2e8f0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Tarjetas Principales con Borde Brillante sutil */
+.card {
+    background-color: #0d1527;
+    border: 1px solid #1e293b;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    transition: border-color 0.3s ease;
+}
+
+.card:hover {
+    border-color: #0099ff;
+}
+
+/* Títulos de los Parciales */
+.card h2 {
+    color: #00d2ff;
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.card p {
+    color: #94a3b8;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Listas y Elementos del Parcial 1 */
+.sub-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-left: 10px;
+}
+
+.item {
+    font-size: 0.95rem;
+    color: #cbd5e1;
+}
+
+.item-link {
+    font-size: 0.95rem;
+    color: #cbd5e1;
+}
+
+.item-link a, .video-main-link {
+    color: #00a3ff;
+    text-decoration: none;
+    margin-left: 8px;
+}
+
+.item-link a:hover, .video-main-link:hover {
+    text-decoration: underline;
+}
+
+/* Estilo de la sección desplegable (Parcial 2) */
+.dropdown-container {
+    border-left: 2px solid #00a3ff;
+    padding-left: 16px;
+    margin-top: 15px;
+}
+
+.dropdown-list {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dropdown-list li {
+    color: #cbd5e1;
+    font-size: 1.1rem;
+    position: relative;
+    padding-left: 20px;
+}
+
+/* Flecha de selección simulada para "Rango" */
+.dropdown-list li.active::before {
+    content: '>';
+    position: absolute;
+    left: 0;
+    color: #00a3ff;
+    font-weight: bold;
+}
+
+/* Lista del Parcial 3 */
+.simple-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.simple-list li {
+    color: #cbd5e1;
+    font-size: 1.1rem;
+}
+
+.simple-list .list-title {
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
